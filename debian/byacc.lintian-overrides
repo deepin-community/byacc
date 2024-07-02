@@ -1,0 +1,6 @@
+## The ".dot" files are test-data (not source-files).
+## lintian's warning for this needs some work.
+#byacc: source-is-missing test/*/grammar.dot *
+#byacc: very-long-line-length-in-source-file test/*/grammar.dot *
+#byacc: very-long-line-length-in-source-file test/btyacc/grammar.dot line 128 is 3077 characters long (>512)
+#byacc: very-long-line-length-in-source-file test/yacc/grammar.dot line 128 is 3077 characters long (>512)
