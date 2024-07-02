@@ -1,3 +1,38 @@
+byacc (1:2.0.20221106-1) unstable; urgency=medium
+
+  * New upstream release
+  * Make program name in manpage consistent with whatis.
+  * Make debian/rules executable.
+  * Use default max-table-size, i.e., INT_MAX.
+  * Standards-Version: 4.6.1.0.
+
+ -- Thomas E. Dickey <dickey@invisible-island.net>  Mon, 07 Nov 2022 17:53:46 -0500
+
+byacc (1:2.0.20220128-1) UNRELEASED; urgency=medium
+
+  * Test-build for 20220128.
+
+ -- Thomas E. Dickey <dickey@invisible-island.net>  Fri, 28 Jan 2022 17:55:01 -0500
+
+byacc (1:2.0.20220114-1) unstable; urgency=medium
+
+  * Use combination of dversionmangle/oversionmangle in watch file to work with
+    upstream versioning of tarballs.
+  * byacc is now built with back-tracking support; as a side-effect
+    debug-output is sent to stderr instead of stdout.
+  * Correct versioning using epoch; the previous package version used only the
+    date/time, while byacc's major/minor version were omitted from the package
+    version.  The program's "-V" option gave that information.
+  * Adopt package and set myself as maintainer (Closes: #1002990).
+  * New upstream release, upgrading from 2014 to 2022.
+  * Update build system (Closes: #965445)
+  * Fix usage of two-fonts macros (Closes: #955175)
+  * Corrected watch-path to the source files (Closes: #916894)
+  * Remove obsolete "README.Debian"
+  * Standards-Version: 4.6.0.1.
+
+ -- Thomas E. Dickey <dickey@invisible-island.net>  Wed, 26 Jan 2022 15:13:59 -0500
+
 byacc (20140715-1) unstable; urgency=medium
 
   * New upstream release
@@ -185,7 +220,7 @@ byacc (1.9-12) unstable; urgency=low
   * Updated to latest version of debhelper, and Standards-Version: 3.2.1.0, closes: Bug#81444
   * Added Build-Depends: debhelper, closes: Bug#70207
   * Removed mktemp() calls in main.c
-  
+
  -- Jason Henry Parker <henry@debian.org>  Mon, 18 Dec 2000 08:02:54 +1000
 
 byacc (1.9-11.7) unstable; urgency=low
@@ -236,6 +271,6 @@ byacc (1.9-11.1) unstable; urgency=low
   * Compressed manpage.
   * Fixed to allow compilation on non-i386 (Fixes #3361).
   * Added extended description (Fixes #3567).
-  * Added diversion to avoid conflict with bison (Fixes #8086). 
+  * Added diversion to avoid conflict with bison (Fixes #8086).
 
  -- Vincent Renardias <vincent@waw.com>  Sun, 20 Apr 1997 15:59:28 +0200
